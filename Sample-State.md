@@ -29,5 +29,25 @@
       title: "Add Pieces class"
       description: "Finish code to implement pieces"
       assignee_id: 5
+      public: true
+    }
+  },
+  session: {
+    current_user: {
+      id: 1,
+      name: "John Doe"
+      email: "johndoe@gmail.com"
+    }
+  },
+  ui: {
+    loading: false,
+    display: {
+      nav: true,
+      tasks_index: true,
+      tasks_form: false
+  },
+  errors: {
+    login: null
+  } 
 }
 ````
