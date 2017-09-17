@@ -1,3 +1,5 @@
+{App Name Placeholder} is an Asana clone, a team productivity tool designed to help manage projects and tasks within organizations.****
+
 **1. New account creation, login, demo login**
 
 **2. A production README**
@@ -21,7 +23,15 @@
   * Adequate styling
   * Smooth, bug-free navigation
 
-7. Tasks
+**7. Tasks**
+  * Users can create new public or private tasks
+  * Users can assign project members to tasks
+  * Users can set a due date for each task
+  * Users can create subtasks within each task
+  * Tasks default to incomplete and users can mark tasks as complete
+  * Adequate styling
+  * Smooth, bug-free navigation
+
 
 
 
