@@ -1,5 +1,5 @@
 > {
-  entities: {
+>   entities: {
     users: {
       1: {
         id: 1,
@@ -28,5 +28,4 @@
       title: "Add Pieces class"
       description: "Finish code to implement pieces"
       assignee_id: 5
-      
 }
