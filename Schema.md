@@ -41,7 +41,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
-| `description`        | string    | not null                       |
+| `description`        | string    |                                |
 | `public`             | boolean   | not null, default true         |
 | `lead_id`            | integer   | not null, indexed, foreign key |
 | `team_id`            | integer   | not null, indexed, foreign key |
