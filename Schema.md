@@ -5,7 +5,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed         |
-| `email`           | string    | not null, indexed, unique |             
+| `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -27,7 +27,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `member_id`       | integer   | not null, indexed, foreign key |
-| `team_id`         | integer   | not null, indexed, foreign key |             
+| `team_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -55,7 +55,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `member_id`       | integer   | not null, indexed, foreign key |
-| `project_id`      | integer   | not null, indexed, foreign key |             
+| `lead_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -72,6 +72,7 @@
 | `description`        | string    |                                |
 | `public`             | boolean   | default: true                  |
 | `completed`          | boolean   | default: false                 |
+| `due_date`           | datetime  |                                |
 | `creator_id`         | integer   | not null, indexed, foreign key |
 | `assignee_id`        | integer   | not null, indexed, foreign key |
 | `project_id`         | integer   | not null, indexed, foreign key |
