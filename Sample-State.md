@@ -6,6 +6,7 @@
          id: 1,
          name: "John Doe",
          email: "johndoe@gmail.com"
+       }
      },
      teams: {
        1: {
@@ -13,7 +14,7 @@
          name: "App Academy",
          lead_id: 3,
          member_ids: [4,1,2]
-         }
+       }
      },
      projects: {
        4: {
@@ -23,6 +24,7 @@
          member_ids: [5,6,7],
          task_ids: [1,4,8],
          public: true
+       }
      },
      tasks: {
        id: 1,
@@ -45,6 +47,7 @@
        nav: true,
        tasks_index: true,
        tasks_form: false
+     }
    },
    errors: {
      login: null
