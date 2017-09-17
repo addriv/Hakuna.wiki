@@ -12,6 +12,11 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 
+## TeamForm
++ `TeamFormContainer` + `TeamForm`
+  + Route: `/#/newTeam`
+  **Note:** Render team form only when user is not in a team
+
 ## Sidebar
 + `SidebarContainer` + `Sidebar`
   + Route: `/#/dashboard`
