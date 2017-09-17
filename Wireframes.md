@@ -1,1 +1,1 @@
-![dashboard](https://github.com/addriv/fullstack/blob/master/wireframes/dashboard_main.png?raw=true)Wireframes
+![dashboard](https://github.com/addriv/fullstack/blob/master/wireframes/dashboard_main.png?raw=true)
