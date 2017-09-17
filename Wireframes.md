@@ -5,7 +5,7 @@
 ![signup](https://github.com/addriv/fullstack/blob/master/wireframes/signup.png?raw=true)
 
 **Dashboard**
-![dashboard](https://github.com/addriv/fullstack/blob/master/wireframes/dashboard_main.png?raw=true)
+![dashboard](https://github.com/addriv/fullstack/blob/master/wireframes/dashboard.png?raw=true)
 
 **New Team Form**
 ![team_form](https://github.com/addriv/fullstack/blob/master/wireframes/team_form.png?raw=true)
