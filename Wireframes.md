@@ -1,1 +1,1 @@
-Wireframes
+![Dashboard Main](wireframes/dashboard_main.png)Wireframes
