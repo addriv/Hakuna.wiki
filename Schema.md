@@ -21,6 +21,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `lead_id` references `users`  
++ index on `[:name, :lead_id], unique: true`
 
 ## `user_teams`
 | column name       | data type | details                        |
