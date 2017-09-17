@@ -50,6 +50,9 @@
 
 + `lead_id` references `users`  
 + `team_id` references `teams`
++ index on `:team_id`
++ index on `:lead_id`
++ index on `[:name, :team_id, :lead_id], unique: true`
 
 ## `user_projects`
 | column name       | data type | details                        |
