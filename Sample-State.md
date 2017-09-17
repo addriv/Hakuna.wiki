@@ -1,11 +1,11 @@
-{
+> {
   entities: {
     users: {
       1: {
         id: 1,
         name: "John Doe",
         email: "johndoe@gmail.com"
-    },
+    },__
     teams: {
       1: {
         id: 1,
