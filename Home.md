@@ -1,6 +1,6 @@
 Welcome to the fullstack wiki!
 
-[hakuna Demo!](https://hakuna-.herokuapp.com/) 
+[Hakuna Demo!](https://hakuna-.herokuapp.com/) 
 
 [Component Hierarchy](https://github.com/addriv/Hakuna/wiki/Component-Hierarchy)
 
